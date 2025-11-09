@@ -1,0 +1,6 @@
+{
+  "watch": ["**/*.ts"],
+  "ext": "ts",
+  "ignore": ["**/*.spec.ts", "**/*.test.ts", "node_modules"],
+  "exec": "ts-node app.ts"
+}
